@@ -1,11 +1,11 @@
 {
-  "ultimaCorrida": "2026-12-24T12:42:00-06:00",
+  "ultimaCorrida": "2026-12-28T16:27:00-06:00",
   "revisado": {
-    "rankings": "2026-12-21",
-    "perfil:uxue-guereca": "2026-12-07",
-    "perfil:samantha-bricio": "2026-12-07",
-    "perfil:sofia-maldonado": "2026-12-07",
-    "perfil:grecia-castro": "2026-12-07",
+    "rankings": "2026-12-28",
+    "perfil:uxue-guereca": "2026-12-28",
+    "perfil:samantha-bricio": "2026-12-28",
+    "perfil:sofia-maldonado": "2026-12-28",
+    "perfil:grecia-castro": "2026-12-28",
     "dondever:proximo-torneo": "2026-11-05",
     "dondever:serie-a1-it": "2026-11-05",
     "perfil:argentina-ung": "2026-12-15",
@@ -115,11 +115,95 @@
       "texto": "Ximena Solar: Tercer lugar nacional en la Conferencia CONADEIP",
       "fuente": "https://www.anahuac.mx/veracruz/deportes/ximena-cruz-solar-va-por-un-lugar-en-la-seleccion-nacional-de-voleibol",
       "fecha": "2026-12-21"
+    },
+    {
+      "clave": "perfil:uxue-guereca:club:university of new mexico|2019-24",
+      "seccion": "Perfiles",
+      "texto": "Uxue Guereca: club University of New Mexico (2019-24)",
+      "fuente": "https://www.lovb.com/teams/lovb-miami-volleyball/athletes/uxue-guereca",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:uxue-guereca:destacado:mejor atacante best outside hitter norceca final four 2026",
+      "seccion": "Perfiles",
+      "texto": "Uxue Guereca: sale \"Campeonato Mundial 2025 con México\" (2025) y entra \"Mejor Atacante (Best Outside Hitter), NORCECA Final Four 2026\" (2026)",
+      "fuente": "https://www.lovb.com/teams/lovb-miami-volleyball/athletes/uxue-guereca",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:samantha-bricio:club:fenerbahce|2024-25",
+      "seccion": "Perfiles",
+      "texto": "Samantha Bricio: club Fenerbahçe (2024-25)",
+      "fuente": "https://paralelo19.tv/deportes/2026/10/05/samantha-bricio-regresa-superliga-china-beijing-arctic-ocean",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:sofia-maldonado:club:university of louisville|2024-25",
+      "seccion": "Perfiles",
+      "texto": "Sofía Maldonado: club University of Louisville (2024-25)",
+      "fuente": "https://ge.globo.com/sp/tem-esporte/volei/noticia/2026/06/01/sesi-bauru-contrata-a-mexicana-sofia-maldonado-mvp-da-liga-dos-eua.ghtml",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:sofia-maldonado:destacado:mvp de la major league volleyball",
+      "seccion": "Perfiles",
+      "texto": "Sofía Maldonado: sale \"Mejor atacante (ponteira) de la NCAA\" (2024) y entra \"MVP de la Major League Volleyball\" (2026)",
+      "fuente": "https://ge.globo.com/sp/tem-esporte/volei/noticia/2026/06/01/sesi-bauru-contrata-a-mexicana-sofia-maldonado-mvp-da-liga-dos-eua.ghtml",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:sofia-maldonado:destacado:mejor ponteira del norceca final six",
+      "seccion": "Perfiles",
+      "texto": "Sofía Maldonado: sale \"Vice-campeona de la NCAA\" (2024) y entra \"Mejor Ponteira del NORCECA Final Six\" (2026)",
+      "fuente": "https://bauru.sesisp.org.br/noticia/sofia-maldonado-do-sesi-volei-bauru-vence-cinco-titulos-individuais-em-torneios-com-selecao-mexicana",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:grecia-castro:club:gigantes de aguascalientes|2026-27",
+      "seccion": "Perfiles",
+      "texto": "Grecia Castro: club Gigantes de Aguascalientes (2026-27)",
+      "fuente": "https://women.volleybox.net/grecia-castro-p23459",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:grecia-castro:club:aguilas uas|2021-22",
+      "seccion": "Perfiles",
+      "texto": "Grecia Castro: club Aguilas UAS (2021-22)",
+      "fuente": "https://women.volleybox.net/grecia-castro-p23459",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:grecia-castro:club:baja california|2020-21",
+      "seccion": "Perfiles",
+      "texto": "Grecia Castro: club Baja California (2020-21)",
+      "fuente": "https://women.volleybox.net/grecia-castro-p23459",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:grecia-castro:club:ireris|2019-20",
+      "seccion": "Perfiles",
+      "texto": "Grecia Castro: club Ireris (2019-20)",
+      "fuente": "https://women.volleybox.net/grecia-castro-p23459",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:grecia-castro:club:aguilas uas|2018-19",
+      "seccion": "Perfiles",
+      "texto": "Grecia Castro: club Aguilas UAS (2018-19)",
+      "fuente": "https://women.volleybox.net/grecia-castro-p23459",
+      "fecha": "2026-12-28"
+    },
+    {
+      "clave": "perfil:grecia-castro:destacado:participacion en el campeonato mundial fivb",
+      "seccion": "Perfiles",
+      "texto": "Grecia Castro: sale \"Medallista de bronce en Juegos Panamericanos Santiago 2023\" (2023) y entra \"Participación en el Campeonato Mundial FIVB\" (2025)",
+      "fuente": "https://women.volleybox.net/grecia-castro-p23459",
+      "fecha": "2026-12-28"
     }
   ],
   "rechazos": [],
   "tavily": {
     "mes": "2026-12",
-    "creditos": 410
+    "creditos": 482
   }
 }

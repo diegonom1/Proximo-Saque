@@ -1,46 +1,6 @@
 {
-  "actualizado": "2026-12-24T12:42:00-06:00",
+  "actualizado": "2026-12-28T16:27:00-06:00",
   "partidos": [
-    {
-      "id": "club-uyba-2026-12-26",
-      "tipo": "club",
-      "clubId": "uyba",
-      "torneoId": null,
-      "ligaId": "serie-a1-it",
-      "inicio": "2026-12-26T20:00:00+01:00",
-      "zonaSede": "Europe/Rome",
-      "horaConfirmada": true,
-      "local": "ChorusLife Volley Bergamo",
-      "visitante": "Laica Cioccolato Uyba",
-      "nuestro": "visita",
-      "competencia": "LVF A1 Fineco · 3a Giornata - Ritorno",
-      "sede": "Choruslife Arena - Bergamo",
-      "convocadas": null,
-      "transmision": [],
-      "fuente": "https://www.legavolleyfemminile.it/club/uyba-busto-arsizio/710946/calendario",
-      "confianza": "alta",
-      "origen": "ia"
-    },
-    {
-      "id": "club-choruslife-volley-bergamo-2026-12-26",
-      "tipo": "club",
-      "clubId": "choruslife-volley-bergamo",
-      "torneoId": null,
-      "ligaId": "serie-a1-it",
-      "inicio": "2026-12-26T20:00:00+01:00",
-      "zonaSede": "Europe/Rome",
-      "horaConfirmada": true,
-      "local": "ChorusLife Volley Bergamo",
-      "visitante": "Laica Cioccolato Uyba",
-      "nuestro": "local",
-      "competencia": "LVF A1 Fineco · 3a Giornata - Ritorno",
-      "sede": "Choruslife Arena - Bergamo",
-      "convocadas": null,
-      "transmision": [],
-      "fuente": "https://www.legavolleyfemminile.it/club/choruslife-volley-bergamo/710944/calendario?lang=en",
-      "confianza": "alta",
-      "origen": "ia"
-    },
     {
       "id": "club-nancy-2026-12-30",
       "tipo": "club",
@@ -80,7 +40,7 @@
       "visitante": "Beijing Arctic Ocean",
       "nuestro": "visita",
       "competencia": "中国女子排球超级联赛 · Regular Season",
-      "sede": "Shanghái",
+      "sede": "Shanghai",
       "convocadas": null,
       "transmision": [],
       "fuente": "https://tiyu.baidu.com/al/match?match=%E5%A5%B3%E6%8E%92%E8%81%94%E8%B5%9B&tab=%E8%B5%9B%E7%A8%8B",
@@ -100,7 +60,7 @@
       "visitante": "江苏中天钢铁",
       "nuestro": "local",
       "competencia": "中国女子排球超级联赛 · Regular Season",
-      "sede": "北京越野光彩体育馆",
+      "sede": "北京",
       "convocadas": null,
       "transmision": [],
       "fuente": "https://tiyu.baidu.com/al/match?match=%E5%A5%B3%E6%8E%92%E8%81%94%E8%B5%9B&tab=%E8%B5%9B%E7%A8%8B",
@@ -160,7 +120,7 @@
       "visitante": "LOVB Austin",
       "nuestro": "local",
       "competencia": "LOVB Pro · Temporada Regular",
-      "sede": "Watsco Arena",
+      "sede": "Watsco Center",
       "convocadas": null,
       "transmision": [],
       "fuente": "https://www.lovb.com/news/lovb-miami-announces-2027-inaugural-season-schedule-",
@@ -239,7 +199,7 @@
       "local": "AFM Volley",
       "visitante": "Formis",
       "nuestro": "visita",
-      "competencia": "Sportklub Superliga · 11. krog",
+      "competencia": "Sportklub Superliga ženske · 11. krog",
       "sede": "SIC Radovljica",
       "convocadas": null,
       "transmision": [],
@@ -319,7 +279,7 @@
       "local": "Formis",
       "visitante": "OTP banka Branik",
       "nuestro": "local",
-      "competencia": "Sportklub Superliga · 12. krog",
+      "competencia": "Sportklub Superliga ženske · 12. krog",
       "sede": "VŠD Hoče",
       "convocadas": null,
       "transmision": [],
@@ -519,7 +479,7 @@
       "local": "Luka Koper Volley",
       "visitante": "Formis",
       "nuestro": "visita",
-      "competencia": "Sportklub Superliga · 13. krog",
+      "competencia": "Sportklub Superliga ženske · 13. krog",
       "sede": "OŠ Koper",
       "convocadas": null,
       "transmision": [],
@@ -586,6 +546,66 @@
       "fuente": "https://www.legavolleyfemminile.it/club/uyba-busto-arsizio/710946/calendario",
       "confianza": "alta",
       "origen": "ia"
+    },
+    {
+      "id": "club-nancy-2027-02-06",
+      "tipo": "club",
+      "clubId": "nancy",
+      "torneoId": null,
+      "ligaId": "ligue-a-fr",
+      "inicio": "2027-02-06T12:00:00+01:00",
+      "zonaSede": "Europe/Paris",
+      "horaConfirmada": false,
+      "local": "Levallois Paris",
+      "visitante": "Vandœuvre Nancy",
+      "nuestro": "visita",
+      "competencia": "Ligue A Féminine · 20e journée",
+      "sede": "Levallois-Perret",
+      "convocadas": null,
+      "transmision": [],
+      "fuente": "https://spikelive.fr/ligue/laf/calendrier",
+      "confianza": "alta",
+      "origen": "ia"
+    },
+    {
+      "id": "club-choruslife-volley-bergamo-2027-02-07",
+      "tipo": "club",
+      "clubId": "choruslife-volley-bergamo",
+      "torneoId": null,
+      "ligaId": "serie-a1-it",
+      "inicio": "2027-02-07T17:00:00+01:00",
+      "zonaSede": "Europe/Rome",
+      "horaConfirmada": true,
+      "local": "Prosecco Doc A.Carraro Imoco Conegliano",
+      "visitante": "ChorusLife Volley Bergamo",
+      "nuestro": "visita",
+      "competencia": "Serie A1 femminile · 9a Giornata - Ritorno",
+      "sede": "Palaverde - Villorba",
+      "convocadas": null,
+      "transmision": [],
+      "fuente": "https://www.legavolleyfemminile.it/club/choruslife-volley-bergamo/710944/calendario",
+      "confianza": "alta",
+      "origen": "ia"
+    },
+    {
+      "id": "club-nancy-2027-02-13",
+      "tipo": "club",
+      "clubId": "nancy",
+      "torneoId": null,
+      "ligaId": "ligue-a-fr",
+      "inicio": "2027-02-13T19:30:00+01:00",
+      "zonaSede": "Europe/Paris",
+      "horaConfirmada": true,
+      "local": "Vandœuvre Nancy",
+      "visitante": "Terville Florange",
+      "nuestro": "local",
+      "competencia": "Ligue A Féminine · 21e journée",
+      "sede": "Vandœuvre-lès-Nancy",
+      "convocadas": null,
+      "transmision": [],
+      "fuente": "https://spikelive.fr/ligue/laf/calendrier",
+      "confianza": "alta",
+      "origen": "ia"
     }
   ],
   "estados": {
@@ -615,9 +635,9 @@
       "revisado": "2026-12-21"
     },
     "guerreras-puebla": {
-      "texto": "La temporada oficial vigente (2026/27) aún no ha iniciado su calendario de partidos según las fuentes disponibles.",
-      "fuente": "https://women.volleybox.net/guerreras-de-puebla-t43415/tournaments",
-      "revisado": "2026-12-21"
+      "texto": "La temporada 2026/27 de la LVP MX está programada para iniciar en enero de 2027.",
+      "fuente": "https://women.volleybox.net/es/women-lvpmx-2026-27-o44893",
+      "revisado": "2026-12-28"
     },
     "avarca-de-menorca": {
       "texto": "La temporada 2026/27 de la Superliga Femenina está en curso y Avarca de Menorca participa en ella.",
@@ -625,9 +645,9 @@
       "revisado": "2026-11-23"
     },
     "mackenzie": {
-      "texto": "La Superliga Femenina 26/27 se encuentra en desarrollo; tras la conclusión de la 11ª jornada (diciembre de 2026), no se registran partidos oficiales programados para el club entre el 24 y el 28 de diciembre de 2026.",
+      "texto": "La fase de turno de la Superliga Femenina 26/27 ha concluido con 11 jornadas disputadas hasta el 22 de diciembre de 2026. No hay información pública disponible en las fuentes consultadas sobre las fechas y horarios de los partidos correspondientes al returno o la segunda fase dentro del rango solicitado (28 de diciembre de 2026 al 11 de febrero de 2027).",
       "fuente": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-28"
     },
     "tijuca-tenis-clube": {
       "texto": "No se encontraron partidos programados para el Tijuca Tênis Clube en el rango solicitado (2026-12-24 al 2026-12-28) en los calendarios de Volleybox. Los partidos listados en Volleybox para la Superliga B no cuentan con fechas específicas asignadas para estas jornadas.",
@@ -635,14 +655,14 @@
       "revisado": "2026-12-24"
     },
     "ok-formis": {
-      "texto": "Liga en curso",
+      "texto": "Temporada 2026/27 en curso",
       "fuente": "https://women.volleybox.net/es/ok-formis-t6677",
-      "revisado": "2026-12-21"
+      "revisado": "2026-12-28"
     },
     "gigantes-aguascalientes": {
-      "texto": "La temporada 2025/2026 de la Liga de Voleibol Profesional de México concluyó en abril de 2026. No hay actividad programada para las fechas solicitadas.",
+      "texto": "La temporada 2025/26 de la Liga de Voleibol Profesional de México (LVP MX) concluyó en abril de 2026. A fecha de 28 de diciembre de 2026, no hay registros de actividad ni calendario confirmado para la temporada 2026/27.",
       "fuente": "https://women.volleybox.net/pt/women-lvpmx-2025-26-g473",
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-28"
     }
   }
 }
