@@ -109,3 +109,7 @@ La guía completa, con los comandos, las fotos y cómo corregir datos, está en 
 ## Aviso
 
 Este es un sitio de aficionados, sin relación oficial con la Selección Mexicana, la Federación Mexicana de Voleibol ni los clubes. Las fotos son de sus autores y llevan su crédito en el sitio.
+
+## Licencia
+
+El código está bajo la licencia [MIT](LICENSE). La licencia cubre solo el código: las fotos, incluidas las que salen en las capturas, y los datos son de sus autores y fuentes.
