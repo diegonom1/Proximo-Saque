@@ -7,7 +7,6 @@ Sitio de aficionados para seguir a la Selección Mexicana femenil de voleibol (c
 ## Reglas de trabajo
 
 - En todo el texto visible del sitio se dice "Plantilla", no "Plantel". Los nombres internos (agente 01, variables, `#plantel`) se pueden quedar.
-- Commits sin líneas `Co-Authored-By` ni menciones a Claude.
 - No hagas commit de fotos sin `credito.txt` lleno.
 - Código, comentarios y textos del sitio en español de México.
 - Mobile first: la mayoría de las visitas llegan desde el celular.
