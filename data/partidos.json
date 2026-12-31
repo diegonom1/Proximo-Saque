@@ -1,32 +1,6 @@
 {
-  "actualizado": "2026-12-28T16:27:00-06:00",
+  "actualizado": "2026-12-31T13:48:00-06:00",
   "partidos": [
-    {
-      "id": "club-nancy-2026-12-30",
-      "tipo": "club",
-      "clubId": "nancy",
-      "torneoId": null,
-      "ligaId": "ligue-a-fr",
-      "inicio": "2026-12-30T19:30:00+01:00",
-      "zonaSede": "Europe/Paris",
-      "horaConfirmada": true,
-      "local": "Vandœuvre Nancy",
-      "visitante": "Mulhouse",
-      "nuestro": "local",
-      "competencia": "Ligue A Féminine · 15e journée",
-      "sede": "Vandœuvre-lès-Nancy",
-      "convocadas": null,
-      "transmision": [
-        {
-          "nombre": "Sport en France",
-          "url": "http://www.sportenfrance.com/competitions/saforelle-power-6",
-          "fuente": "https://spikelive.fr/ligue/laf/calendrier"
-        }
-      ],
-      "fuente": "https://spikelive.fr/ligue/laf/calendrier",
-      "confianza": "alta",
-      "origen": "ia"
-    },
     {
       "id": "club-beijing-2027-01-02",
       "tipo": "club",
@@ -39,7 +13,7 @@
       "local": "上海光明优倍",
       "visitante": "Beijing Arctic Ocean",
       "nuestro": "visita",
-      "competencia": "中国女子排球超级联赛 · Regular Season",
+      "competencia": "中国女子排球超级联赛 · 常规赛",
       "sede": "Shanghai",
       "convocadas": null,
       "transmision": [],
@@ -625,14 +599,14 @@
       "revisado": "2026-11-26"
     },
     "sesi-bauru": {
-      "texto": "La temporada 2026/2027 está en curso; la novena jornada se disputó el 22 de diciembre de 2026.",
+      "texto": "La Superliga Femenina 26/27 se encuentra en pausa tras finalizar la primera vuelta (11 jornadas), con la reanudación programada para el inicio del 'Returno' a partir del 7 de enero de 2027.",
       "fuente": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-31"
     },
     "tigres-uanl": {
-      "texto": "La información disponible en fuentes oficiales de voleibol de sala (Volleybox) solo muestra resultados históricos de partidos ya disputados de la temporada 2026/27. No existe un calendario oficial de encuentros futuros programados en el rango solicitado.",
+      "texto": "La información de partidos futuros disponible en Volleybox no especifica fechas concretas de calendario para el periodo solicitado.",
       "fuente": "https://volleybox.net/it/tigres-uanl-t2386/matches",
-      "revisado": "2026-12-21"
+      "revisado": "2026-12-31"
     },
     "guerreras-puebla": {
       "texto": "La temporada 2026/27 de la LVP MX está programada para iniciar en enero de 2027.",
@@ -645,14 +619,14 @@
       "revisado": "2026-11-23"
     },
     "mackenzie": {
-      "texto": "La fase de turno de la Superliga Femenina 26/27 ha concluido con 11 jornadas disputadas hasta el 22 de diciembre de 2026. No hay información pública disponible en las fuentes consultadas sobre las fechas y horarios de los partidos correspondientes al returno o la segunda fase dentro del rango solicitado (28 de diciembre de 2026 al 11 de febrero de 2027).",
+      "texto": "La Superliga Femenina 26/27 se encuentra en desarrollo; la jornada 12 está programada para iniciar el 7 de enero de 2027.",
       "fuente": "https://cbv.com.br/volei-de-quadra/superliga-a-feminina",
-      "revisado": "2026-12-28"
+      "revisado": "2026-12-31"
     },
     "tijuca-tenis-clube": {
-      "texto": "No se encontraron partidos programados para el Tijuca Tênis Clube en el rango solicitado (2026-12-24 al 2026-12-28) en los calendarios de Volleybox. Los partidos listados en Volleybox para la Superliga B no cuentan con fechas específicas asignadas para estas jornadas.",
-      "fuente": "https://women.volleybox.net/es/women-brazilian-superliga-b-2026-27-g522",
-      "revisado": "2026-12-24"
+      "texto": "No se encontraron partidos programados para el club en el rango solicitado (2026-12-31 al 2027-01-04) en las fuentes consultadas.",
+      "fuente": "https://women.volleybox.net/pt/tijuca-tenis-clube-t4540/matches",
+      "revisado": "2026-12-31"
     },
     "ok-formis": {
       "texto": "Temporada 2026/27 en curso",
@@ -660,9 +634,9 @@
       "revisado": "2026-12-28"
     },
     "gigantes-aguascalientes": {
-      "texto": "La temporada 2025/26 de la Liga de Voleibol Profesional de México (LVP MX) concluyó en abril de 2026. A fecha de 28 de diciembre de 2026, no hay registros de actividad ni calendario confirmado para la temporada 2026/27.",
-      "fuente": "https://women.volleybox.net/pt/women-lvpmx-2025-26-g473",
-      "revisado": "2026-12-28"
+      "texto": "Temporada 2026 terminada; la fase regular concluyó en marzo de 2026 y los playoffs finalizaron posteriormente.",
+      "fuente": "https://www.lja.mx/2026/03/gigantes-de-aguascalientes-a-los-playoffs-del-torneo-femenil-lvp-2026",
+      "revisado": "2026-12-31"
     }
   }
 }
