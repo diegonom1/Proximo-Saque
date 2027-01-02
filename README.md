@@ -1,8 +1,18 @@
 # Próximo Saque
 
-Sitio de aficionados para seguir a la Selección Mexicana femenil de voleibol y a cada seleccionada con su club. Se actualiza solo, dos veces por semana, con agentes de IA.
+[![Publicar sitio](https://github.com/diegonom1/proximo-saque/actions/workflows/deploy.yml/badge.svg)](https://github.com/diegonom1/proximo-saque/actions/workflows/deploy.yml)
+[![Actualizar datos](https://github.com/diegonom1/proximo-saque/actions/workflows/actualizar.yml/badge.svg)](https://github.com/diegonom1/proximo-saque/actions/workflows/actualizar.yml)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue)](LICENSE)
+
+Sitio de aficionados para seguir a la Selección Mexicana femenil de voleibol y a cada seleccionada con su club. Se actualiza solo dos veces por semana: agentes de IA buscan los datos, reglas en código deciden qué se publica y yo reviso cada semana los cambios de la plantilla y los perfiles.
 
 **[Ver el sitio →](https://diegonom1.github.io/proximo-saque/)**
+
+| | |
+|---|---|
+| **Mi rol** | Proyecto personal. Definí la idea, el contenido, las reglas de los datos y cómo debía funcionar, y reviso los cambios cada semana. El código lo escribí con asistencia de IA. |
+| **En producción** | En línea en GitHub Pages, con corridas automáticas cada lunes y jueves desde noviembre de 2026. |
+| **Calidad** | 750 pruebas con Vitest, 62 del programa de fotos en Python y revisión de tipos sin errores. |
 
 ![Recorrido por el inicio y paso de la tarjeta de una jugadora a su perfil](docs/capturas/demo.gif)
 
@@ -19,7 +29,7 @@ Próximo Saque junta todo en un solo lugar y convierte cada partido a tu hora: s
 - **Agenda única** de clubes y Selección, con filtros por jugadora y por liga.
 - **Calendarios `.ics`** para suscribirse a todos los partidos o a los de una sola jugadora, y botón de Google Calendar en cada partido.
 - **Rankings** FIVB y NORCECA, y resultados de los últimos torneos.
-- **Accesible:** funciona con teclado y lector de pantalla, y sin animaciones si el dispositivo pide movimiento reducido.
+- **Accesible:** se recorre con teclado, tiene textos y etiquetas para lector de pantalla, y quita las animaciones si el dispositivo pide movimiento reducido.
 - **Pensado primero para celular**, con transiciones entre la tarjeta y el perfil.
 
 ## Capturas
@@ -90,10 +100,6 @@ Un programa en Python prepara las fotos en mi computadora: detecta la cara, quit
 | [Vitest](https://vitest.dev/) | Pruebas del sitio y de los agentes |
 | Python, rembg y OpenCV | Recorte y preparación de fotos |
 | GitHub Actions y Pages | Actualización programada, publicación y hosting |
-
-## Cómo se hizo
-
-Desarrollé este proyecto con asistencia de IA para escribir el código. Mi parte fue definir la idea, el contenido, cómo debía funcionar y las reglas de los datos, y revisar los cambios de cada semana.
 
 ## Desarrollo
 
